@@ -1,27 +1,27 @@
-# 💫 About Me:
-🚀 Architecting AI-powered software, secure systems, and scalable enterprise solutions.<br><br>
+#  About Me:
+ Architecting AI-powered software, secure systems, and scalable enterprise solutions.<br><br>
 
-🧠 Software Engineering student focused on AI Engineering, Software Architecture, Networking, and Cybersecurity.<br><br>
+ Software Engineering student focused on AI Engineering, Software Architecture, Networking, and Cybersecurity.<br><br>
 
-🤝 Open to internships, freelance projects, research opportunities, and global collaborations.<br><br>
+ Open to internships, freelance projects, research opportunities, and global collaborations.<br><br>
 
-📚 Currently learning:<br>
+ Currently learning:<br>
 • CCNA 200-301<br>
 • Advanced Software Architecture<br>
 • Cloud & DevOps Engineering<br>
 • AI Automation & Multi-Agent Systems<br><br>
 
-💬 Ask me about:<br>
+ Ask me about:<br>
 • React • FastAPI • Flutter • TypeScript • Python<br>
 • Software Architecture • AI Engineering<br>
 • Networking • Cybersecurity • System Design<br><br>
 
-🏆 Current Goals:<br>
+ Current Goals:<br>
 • Build production-ready AI platforms<br>
 • Contribute to impactful open-source projects<br>
 • Grow as a Software & Systems Architect<br><br>
 
-⚡ Philosophy:<br>
+ Philosophy:<br>
 **Architecture Before Code** — Great software is designed before it's developed.
 
 ---
